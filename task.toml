@@ -1,0 +1,48 @@
+schema_version = "1.4"
+artifacts = ["/app/seisrepair"]
+
+[task]
+name = "afterquery/drift-phase-repair"
+version = "1.0.0"
+description = "Repair a seismic phase-association pipeline that must jointly recover event parameters, phase assignments, and station clock drift."
+authors = [{ name = "REPLACE_ME" }]
+keywords = ["seismology", "phase-association", "clock-drift", "nonlinear-inverse-problem"]
+
+[metadata]
+author_name = "REPLACE_ME"
+author_email = "REPLACE_ME"
+author_organization = "REPLACE_ME"
+author_profile = "REPLACE_ME"
+conflicts = "None"
+domain = "geosciences"
+field = "geophysics"
+subfield = "seismology"
+category = "Science"
+subcategory = "seismic-data-processing"
+tags = ["inverse-problems", "robust-estimation", "data-association", "clock-calibration", "scientific-computing"]
+expert_time_estimate_hours = 6.0
+relevant_experience = "Scientific Python, nonlinear least squares, robust estimation, data association, and seismic travel-time modeling."
+difficulty_explanation = "The task uses disclosed seeded synthetic seismic pick data generated from a physical travel-time model. Difficulty comes from coupled event relocation, station affine clock calibration, one-to-one station/phase assignment, clutter rejection, and correction of plausible but wrong initial labels. A local or independently fitted solution can look accurate while remaining globally inconsistent."
+solution_explanation = "The reference implementation alternates globally constrained reassignment with robust joint nonlinear estimation of event locations, origin times, and station clock parameters. It uses event seeds only as initialization and enforces one pick per event for each station/phase channel."
+verification_explanation = "The separate offline verifier generates deterministic hidden synthetic cases from sealed seeds and retains the generator's latent event, station-clock, and pick-assignment truth independently of the reference solver. It checks output schema, scientific parameter accuracy, assignment quality, clutter handling, anchor-clock invariants, determinism, and runtime."
+
+[verifier]
+timeout_sec = 900.0
+environment_mode = "separate"
+
+[verifier.environment]
+network_mode = "no-network"
+cpus = 2
+memory_mb = 4096
+storage_mb = 4096
+
+[agent]
+timeout_sec = 14400.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 1200.0
+os = "linux"
+cpus = 4
+memory_mb = 4096
+storage_mb = 8192

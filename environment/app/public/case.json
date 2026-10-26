@@ -1,0 +1,490 @@
+{
+  "anchor_station_id": "STA00",
+  "bounds": {
+    "depth_km": [
+      1.0,
+      20.0
+    ],
+    "drift_ppm": [
+      -150.0,
+      150.0
+    ],
+    "offset_s": [
+      -0.8,
+      0.8
+    ],
+    "origin_time_s": [
+      0.0,
+      3600.0
+    ],
+    "x_km": [
+      0.0,
+      50.0
+    ],
+    "y_km": [
+      0.0,
+      50.0
+    ]
+  },
+  "event_seeds": [
+    {
+      "depth_km": 7.950341646599946,
+      "id": "E00",
+      "origin_time_s": 519.8930985000335,
+      "x_km": 15.605036470229834,
+      "y_km": 16.1295237693786
+    },
+    {
+      "depth_km": 9.810249845763956,
+      "id": "E01",
+      "origin_time_s": 1469.9965912612804,
+      "x_km": 31.127597445715722,
+      "y_km": 27.900723007209514
+    },
+    {
+      "depth_km": 7.46246329062668,
+      "id": "E02",
+      "origin_time_s": 1474.566820105031,
+      "x_km": 30.41716469026014,
+      "y_km": 10.767585582161107
+    },
+    {
+      "depth_km": 11.580411754675051,
+      "id": "E03",
+      "origin_time_s": 3029.8220637494483,
+      "x_km": 18.014490442468663,
+      "y_km": 36.3625601932017
+    }
+  ],
+  "picks": [
+    {
+      "id": "P045",
+      "initial_event_id": "E03",
+      "observed_time_s": 3034.8684614457025,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA05"
+    },
+    {
+      "id": "P011",
+      "initial_event_id": "E00",
+      "observed_time_s": 529.2764794087061,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA05"
+    },
+    {
+      "id": "P023",
+      "initial_event_id": "E02",
+      "observed_time_s": 1479.234990533855,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P024",
+      "initial_event_id": "E02",
+      "observed_time_s": 1482.612734477374,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P037",
+      "initial_event_id": "E03",
+      "observed_time_s": 3041.6267527442997,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P006",
+      "initial_event_id": "E00",
+      "observed_time_s": 526.2958320726124,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P002",
+      "initial_event_id": "E00",
+      "observed_time_s": 525.1934419348211,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P008",
+      "initial_event_id": "E00",
+      "observed_time_s": 523.0373701146584,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P029",
+      "initial_event_id": "E01",
+      "observed_time_s": 1484.2292451385783,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P004",
+      "initial_event_id": "E00",
+      "observed_time_s": 524.691877628868,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P028",
+      "initial_event_id": "E02",
+      "observed_time_s": 1480.233121953847,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P027",
+      "initial_event_id": "E02",
+      "observed_time_s": 1485.8471398427191,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P005",
+      "initial_event_id": "E01",
+      "observed_time_s": 528.066432156381,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P021",
+      "initial_event_id": "E02",
+      "observed_time_s": 1478.5397736701102,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P014",
+      "initial_event_id": "E01",
+      "observed_time_s": 1474.4925976836928,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P043",
+      "initial_event_id": "E03",
+      "observed_time_s": 3040.3937007694994,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P022",
+      "initial_event_id": "E01",
+      "observed_time_s": 1473.9292725092366,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA05"
+    },
+    {
+      "id": "P047",
+      "initial_event_id": null,
+      "observed_time_s": 2190.0,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P013",
+      "initial_event_id": "E01",
+      "observed_time_s": 1481.3852073517867,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P001",
+      "initial_event_id": "E00",
+      "observed_time_s": 525.3558423101173,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P042",
+      "initial_event_id": "E03",
+      "observed_time_s": 3036.055940256211,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P010",
+      "initial_event_id": "E00",
+      "observed_time_s": 525.4512276096137,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA05"
+    },
+    {
+      "id": "P033",
+      "initial_event_id": "E02",
+      "observed_time_s": 1485.2108390157869,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA05"
+    },
+    {
+      "id": "P009",
+      "initial_event_id": "E00",
+      "observed_time_s": 525.3078744264463,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P044",
+      "initial_event_id": "E03",
+      "observed_time_s": 3032.843295805053,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA05"
+    },
+    {
+      "id": "P039",
+      "initial_event_id": "E03",
+      "observed_time_s": 3034.932871821743,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P007",
+      "initial_event_id": "E00",
+      "observed_time_s": 530.6678594440859,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P017",
+      "initial_event_id": "E01",
+      "observed_time_s": 1478.8855109378715,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P020",
+      "initial_event_id": "E01",
+      "observed_time_s": 1474.9193378581913,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P046",
+      "initial_event_id": null,
+      "observed_time_s": 950.0,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P032",
+      "initial_event_id": "E02",
+      "observed_time_s": 1480.7890391499345,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA05"
+    },
+    {
+      "id": "P025",
+      "initial_event_id": "E02",
+      "observed_time_s": 1478.9142915818454,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P015",
+      "initial_event_id": "E01",
+      "observed_time_s": 1477.6223089699554,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P034",
+      "initial_event_id": null,
+      "observed_time_s": 3036.0881037741183,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P036",
+      "initial_event_id": "E03",
+      "observed_time_s": 3036.8615080973354,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P041",
+      "initial_event_id": "E03",
+      "observed_time_s": 3037.799989422321,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P031",
+      "initial_event_id": "E02",
+      "observed_time_s": 1477.980915919034,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P012",
+      "initial_event_id": "E01",
+      "observed_time_s": 1476.6326740641482,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P019",
+      "initial_event_id": "E01",
+      "observed_time_s": 1475.4468973688474,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P016",
+      "initial_event_id": "E01",
+      "observed_time_s": 1475.1558835775124,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P040",
+      "initial_event_id": "E03",
+      "observed_time_s": 3034.630444686358,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P018",
+      "initial_event_id": "E01",
+      "observed_time_s": 1473.2354683255726,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA03"
+    },
+    {
+      "id": "P000",
+      "initial_event_id": "E00",
+      "observed_time_s": 523.1237527427165,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P030",
+      "initial_event_id": "E02",
+      "observed_time_s": 1476.4800191295174,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA04"
+    },
+    {
+      "id": "P026",
+      "initial_event_id": "E02",
+      "observed_time_s": 1481.0902118312908,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P003",
+      "initial_event_id": "E00",
+      "observed_time_s": 528.8599638632853,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA01"
+    },
+    {
+      "id": "P038",
+      "initial_event_id": "E03",
+      "observed_time_s": 3032.829394532105,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    },
+    {
+      "id": "P035",
+      "initial_event_id": "E03",
+      "observed_time_s": 3040.4260118531242,
+      "phase": "S",
+      "sigma_s": 0.006,
+      "station_id": "STA00"
+    },
+    {
+      "id": "P048",
+      "initial_event_id": null,
+      "observed_time_s": 3300.0,
+      "phase": "P",
+      "sigma_s": 0.006,
+      "station_id": "STA02"
+    }
+  ],
+  "reference_time_s": 1800.0,
+  "stations": [
+    {
+      "id": "STA00",
+      "x_km": 4.0,
+      "y_km": 5.0
+    },
+    {
+      "id": "STA01",
+      "x_km": 44.0,
+      "y_km": 7.0
+    },
+    {
+      "id": "STA02",
+      "x_km": 8.0,
+      "y_km": 43.0
+    },
+    {
+      "id": "STA03",
+      "x_km": 42.0,
+      "y_km": 42.0
+    },
+    {
+      "id": "STA04",
+      "x_km": 25.0,
+      "y_km": 2.0
+    },
+    {
+      "id": "STA05",
+      "x_km": 24.0,
+      "y_km": 47.0
+    }
+  ],
+  "velocities_km_s": {
+    "P": 6.0,
+    "S": 3.5
+  }
+}
